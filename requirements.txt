@@ -3,7 +3,7 @@ deprecated
 flatdict>=4.0,<5
 # orjson versions 3.7.0 through 3.9.14 library has
 # vulnerability https://devhub.checkmarx.com/cve-details/CVE-2024-27454/.
-orjson>=3.10,<4
+orjson>=3.11.5,<4
 prettytable  # Temporary required for summary
 requests>=2.32.2
 sseclient-py>=1.7,<2
