@@ -6,7 +6,7 @@ flatdict>=4.0,<5
 orjson>=3.10,<4
 prettytable  # Temporary required for summary
 requests>=2.32.2
-sseclient-py>=1.7,<2
+sseclient-py>=1.9.0,<2
 tabulate
 treelib>=1.6.1,<2
 # setuptools~=65.5
